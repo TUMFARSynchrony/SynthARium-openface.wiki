@@ -10,4 +10,4 @@ The following optimizations are implemented for the Action Unit extraction modul
 - Early model loading and warm-up runs are implemented to overcome cold-start problem as the original implementation loads the models when the first frame arrives.
 - ROI approach along with a recovery algorithm is implemented to mitigate long encoding/decoding times. Only the ROI image containing the face with some offset is sent to this OpenFace fork from the experimental-hub backend. This results in lower encoding/decoding times as encoding/decoding times are bound to the frame size. The recovery algorithm is responsible for recovering the full frame when the AU extraction fails.
 
-For a better performance, run it with `OMP_NUM_THREADS=1` and `VECLIB_MAXIMUM_THREADS=1` in the environment variables as also suggested [here](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation#openblas-performance)
+For a better performance, run it with `OMP_NUM_THREADS=1` and `VECLIB_MAXIMUM_THREADS=1` in the environment variables as also suggested [here](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Mac-installation#openblas-performance).
